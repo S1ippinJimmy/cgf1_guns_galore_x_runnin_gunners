@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<Avatar.AvatarDef>
+        <defName>CGF1_MWP_Apparel_RNG_Balaclava</defName>
+        <partName>Headgear</partName>
+        <hideHair>true</hideHair>
+		<hideBeard>true</hideBeard>
+        <unisexPath>CGF1/Avatar/RunNGunners/Balaclava</unisexPath>
+    </Avatar.AvatarDef>
+
+	<Avatar.AvatarDef>
+        <defName>CGF1_MWP_Apparel_RNG_TacticalHelmet</defName>
+        <partName>Headgear</partName>
+        <hideHair>true</hideHair>
+        <unisexPath>CGF1/Avatar/RunNGunners/TacticalHelmet</unisexPath>
+    </Avatar.AvatarDef>
+
+    <Avatar.AvatarDef>
+        <defName>CGF1_MWP_Apparel_RNG_TacticalHelmet_Balaclava</defName>
+        <partName>Headgear</partName>
+        <hideHair>true</hideHair>
+        <hideBeard>true</hideBeard>
+        <unisexPath>CGF1/Avatar/RunNGunners/TacticalHelmet_Balaclava</unisexPath>
+    </Avatar.AvatarDef>
+	
+	<Avatar.AvatarDef>
+        <defName>CGF1_MWP_Apparel_RNG_TacticalHelmet_GasMask</defName>
+        <partName>Headgear</partName>
+        <hideHair>true</hideHair>
+        <hideBeard>true</hideBeard>
+        <unisexPath>CGF1/Avatar/RunNGunners/TacticalHelmet_GasMask</unisexPath>
+    </Avatar.AvatarDef>
+
+</Defs>

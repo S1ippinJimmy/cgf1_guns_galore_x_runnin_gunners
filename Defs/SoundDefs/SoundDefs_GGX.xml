@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	
+	<SoundDef>
+		<defName>CGF1_MWP_SFX_GGX_FCI_AssaultRifle</defName>
+		<context>MapOnly</context>
+		<eventNames />  
+		<maxSimultaneous>1</maxSimultaneous>  
+		<subSounds>
+			<li>
+				<name>Shot</name>
+				<grains>
+					<li Class="AudioGrain_Clip">
+					<clipPath>Weapons_CGF1/FCI_AssaultRifle</clipPath>
+					</li>
+				</grains>      
+				<volumeRange>40</volumeRange>   
+				<pitchRange>
+					<min>0.9</min>        
+					<max>1.0</max>
+				</pitchRange>      
+				<sustainLoop>False</sustainLoop>
+			</li>
+		</subSounds>
+	</SoundDef>	
+	
+	<SoundDef>
+		<defName>CGF1_MWP_SFX_GGX_FCI_Carbine</defName>
+		<context>MapOnly</context>
+		<eventNames />  
+		<maxSimultaneous>1</maxSimultaneous>  
+		<subSounds>
+			<li>
+				<name>Shot</name>
+				<grains>
+					<li Class="AudioGrain_Clip">
+					<clipPath>Weapons_CGF1/FCI_Carbine</clipPath>
+					</li>
+				</grains>      
+				<volumeRange>40</volumeRange>   
+				<pitchRange>
+					<min>0.9</min>        
+					<max>1.0</max>
+				</pitchRange>      
+				<sustainLoop>False</sustainLoop>
+			</li>
+		</subSounds>
+	</SoundDef>	
+</Defs>

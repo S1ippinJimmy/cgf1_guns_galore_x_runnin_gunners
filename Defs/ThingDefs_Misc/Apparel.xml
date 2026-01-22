@@ -1,0 +1,421 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	
+	<ThingDef Name="CGF1_MWP_Apparel_UnmakeableBase" Abstract="True">
+			<thingClass>Apparel</thingClass>
+			<category>Item</category>
+			<drawerType>MapMeshOnly</drawerType>
+			<selectable>True</selectable>
+			<pathCost>14</pathCost>
+			<useHitPoints>True</useHitPoints>
+			<techLevel>Medieval</techLevel>
+			<graphicData>
+			  <onGroundRandomRotateAngle>35</onGroundRandomRotateAngle>
+			</graphicData>
+			<drawGUIOverlay>true</drawGUIOverlay>
+			<statBases>
+			  <MaxHitPoints>100</MaxHitPoints>
+			  <Flammability>1.0</Flammability>
+			  <DeteriorationRate>2</DeteriorationRate>
+			  <Beauty>-3</Beauty>
+			</statBases>
+			<altitudeLayer>Item</altitudeLayer>
+			<alwaysHaulable>True</alwaysHaulable>
+			<tickerType>Never</tickerType>
+			<burnableByRecipe>true</burnableByRecipe>
+			<smeltable>false</smeltable>
+			<comps>
+			  <li Class="CompProperties_Forbiddable"/>
+			  <li>
+				<compClass>CompQuality</compClass>
+			  </li>
+			  <li Class="CompProperties_Styleable"></li>
+			</comps>
+	</ThingDef>
+
+
+	<ThingDef ParentName="CGF1_MWP_Apparel_UnmakeableBase">
+		<defName>CGF1_MWP_Apparel_RNG_TacticalHelmet</defName>
+		<label>run'n'gunners tactical helmet</label>
+		<description>A lightweight Run'N'Gunners combat helmet.</description>
+		<techLevel>Industrial</techLevel>
+		<graphicData>
+		  <texPath>CGF1/Apparel/Runnin_Gunners/TacticalHelmet</texPath>
+		  <graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<uiIconScale>1.8</uiIconScale>
+		<statBases>
+		  <MarketValue>575</MarketValue>
+		  <MaxHitPoints>150</MaxHitPoints>
+		  <Mass>1.2</Mass>
+		  <ArmorRating_Sharp>0.75</ArmorRating_Sharp>
+		  <ArmorRating_Blunt>0.35</ArmorRating_Blunt>
+		  <ArmorRating_Heat>0.42</ArmorRating_Heat>
+		  <Insulation_Cold>0.45</Insulation_Cold>
+		  <EquipDelay>1.5</EquipDelay>
+		</statBases>
+		<apparel>
+		  <countsAsClothingForNudity>false</countsAsClothingForNudity>
+		  <bodyPartGroups>
+			<li>UpperHead</li>
+		  </bodyPartGroups>
+		  <wornGraphicPath>CGF1/Apparel/Runnin_Gunners/TacticalHelmet</wornGraphicPath>
+		  <layers>
+			<li>Overhead</li>
+		  </layers>
+		  <tags>
+			<li>CGF1_MWP_RNG_Helmet</li>
+		  </tags>
+		  <defaultOutfitTags>
+			<li>Soldier</li>
+		  </defaultOutfitTags>
+		</apparel>
+		<tradeTags/>
+		<thingCategories>
+		  <li>ArmorHeadgear</li>
+		</thingCategories>
+	</ThingDef>
+	
+	<ThingDef ParentName="CGF1_MWP_Apparel_UnmakeableBase">
+		<defName>CGF1_MWP_Apparel_RNG_Balaclava</defName>
+		<label>run'n'gunners balaclava</label>
+		<description>A lightweight Run'N'Gunners combat helmet.</description>
+		<techLevel>Industrial</techLevel>
+		<graphicData>
+		  <texPath>CGF1/Apparel/Runnin_Gunners/Balaclava</texPath>
+		  <graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<uiIconScale>1.8</uiIconScale>
+		<statBases>
+		  <MarketValue>80</MarketValue>
+		  <MaxHitPoints>150</MaxHitPoints>
+		  <Mass>0.2</Mass>
+		  <ArmorRating_Sharp>0.25</ArmorRating_Sharp>
+		  <ArmorRating_Blunt>0.04</ArmorRating_Blunt>
+		  <ArmorRating_Heat>0.12</ArmorRating_Heat>
+		  <Insulation_Cold>6</Insulation_Cold>
+		  <Insulation_Heat>3</Insulation_Heat>
+		  <EquipDelay>1</EquipDelay>
+		</statBases>
+		<apparel>
+		  <countsAsClothingForNudity>false</countsAsClothingForNudity>
+		  <bodyPartGroups>
+			<li>FullHead</li>
+		  </bodyPartGroups>
+		  <wornGraphicPath>CGF1/Apparel/Runnin_Gunners/Balaclava</wornGraphicPath>
+		  <layers>
+			<li>Overhead</li>
+		  </layers>
+		  <tags/>
+		  <defaultOutfitTags>
+			<li>Soldier</li>
+		  </defaultOutfitTags>
+		  <canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+          <canBeGeneratedToSatisfyWarmth>false</canBeGeneratedToSatisfyWarmth>
+          <canBeGeneratedToSatisfyToxicEnvironmentResistance>false</canBeGeneratedToSatisfyToxicEnvironmentResistance>
+		</apparel>
+		<tradeTags/>
+		<thingCategories>
+		  <li>Headgear</li>
+		</thingCategories>
+	</ThingDef>
+	
+	<ThingDef ParentName="CGF1_MWP_Apparel_UnmakeableBase">
+		<defName>CGF1_MWP_Apparel_RNG_TacticalHelmet_Balaclava</defName>
+		<label>run'n'gunners tactical helmet &amp; balaclava</label>
+		<description>A lightweight Run'N'Gunners combat helmet.</description>
+		<techLevel>Industrial</techLevel>
+		<graphicData>
+		  <texPath>CGF1/Apparel/Runnin_Gunners/TacticalHelmet_Balaclava</texPath>
+		  <graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<uiIconScale>1.8</uiIconScale>
+		<statBases>
+		  <MarketValue>575</MarketValue>
+		  <MaxHitPoints>150</MaxHitPoints>
+		  <Mass>1.2</Mass>
+		  <ArmorRating_Sharp>0.75</ArmorRating_Sharp>
+		  <ArmorRating_Blunt>0.35</ArmorRating_Blunt>
+		  <ArmorRating_Heat>0.42</ArmorRating_Heat>
+		  <Insulation_Cold>0.45</Insulation_Cold>
+		  <EquipDelay>1.5</EquipDelay>
+		</statBases>
+		<apparel>
+		  <countsAsClothingForNudity>false</countsAsClothingForNudity>
+		  <bodyPartGroups>
+			<li>UpperHead</li>
+			<li>FullHead</li>
+		  </bodyPartGroups>
+		  <wornGraphicPath>CGF1/Apparel/Runnin_Gunners/TacticalHelmet_Balaclava</wornGraphicPath>
+		  <layers>
+			<li>Overhead</li>
+		  </layers>
+		  <tags>
+			<li>CGF1_MWP_RNG_Helmet</li>
+		  </tags>
+		  <defaultOutfitTags>
+			<li>Soldier</li>
+		  </defaultOutfitTags>
+		</apparel>
+		<tradeTags/>
+		<thingCategories>
+		  <li>ArmorHeadgear</li>
+		</thingCategories>
+	</ThingDef>
+	
+	<ThingDef ParentName="CGF1_MWP_Apparel_UnmakeableBase">
+		<defName>CGF1_MWP_Apparel_RNG_TacticalHelmet_GasMask</defName>
+		<label>run'n'gunners tactical helmet &amp; gas mask</label>
+		<description>A lightweight Run'N'Gunners combat helmet paired with a gas mask.</description>
+		<techLevel>Industrial</techLevel>
+		<graphicData>
+		  <texPath>CGF1/Apparel/Runnin_Gunners/GasMask</texPath>
+		  <graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<uiIconScale>1.8</uiIconScale>
+		<statBases>
+		  <MarketValue>600</MarketValue>
+		  <MaxHitPoints>150</MaxHitPoints>
+		  <Mass>1.35</Mass>
+		  <ArmorRating_Sharp>0.75</ArmorRating_Sharp>
+		  <ArmorRating_Blunt>0.35</ArmorRating_Blunt>
+		  <ArmorRating_Heat>0.42</ArmorRating_Heat>
+		  <Insulation_Cold>0.45</Insulation_Cold>
+		  <EquipDelay>1.5</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<ToxicEnvironmentResistance>0.8</ToxicEnvironmentResistance>
+		</equippedStatOffsets>
+		<apparel>
+		  <countsAsClothingForNudity>false</countsAsClothingForNudity>
+		  <immuneToToxGasExposure>true</immuneToToxGasExposure>
+		  <bodyPartGroups>
+			<li>UpperHead</li>
+			<li>FullHead</li>
+		  </bodyPartGroups>
+		  <wornGraphicPath>CGF1/Apparel/Runnin_Gunners/GasMask</wornGraphicPath>
+		  <layers>
+			<li>Overhead</li>
+		  </layers>
+		  <tags>
+			<li>CGF1_MWP_RNG_Helmet</li>
+		  </tags>
+		  <defaultOutfitTags>
+			<li>Soldier</li>
+		  </defaultOutfitTags>
+		  <canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+          <canBeGeneratedToSatisfyWarmth>false</canBeGeneratedToSatisfyWarmth>
+          <canBeGeneratedToSatisfyToxicEnvironmentResistance>false</canBeGeneratedToSatisfyToxicEnvironmentResistance>
+		</apparel>
+		<tradeTags/>
+		<thingCategories>
+		  <li>ArmorHeadgear</li>
+		</thingCategories>
+	</ThingDef>
+	
+	<ThingDef ParentName="CGF1_MWP_Apparel_UnmakeableBase">
+		<defName>CGF1_MWP_Apparel_RNG_TacticalVest</defName>
+		<label>run'n'gunners tactical vest</label>
+		<description>A Run'N'Gunners tactical vest.</description>
+		<techLevel>Industrial</techLevel>
+		<graphicData>
+		  <texPath>CGF1/Apparel/Runnin_Gunners/TacticalVest</texPath>
+		  <graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<statBases>
+		  <MarketValue>280</MarketValue>
+		  <MaxHitPoints>150</MaxHitPoints>
+		  <Mass>2.5</Mass>
+		  <ArmorRating_Sharp>1.15</ArmorRating_Sharp>
+		  <ArmorRating_Blunt>0.41</ArmorRating_Blunt>
+		  <ArmorRating_Heat>0.31</ArmorRating_Heat>
+		  <Insulation_Cold>1</Insulation_Cold>
+		  <EquipDelay>5</EquipDelay>
+		</statBases>
+		<apparel>
+		  <countsAsClothingForNudity>true</countsAsClothingForNudity>
+		  <bodyPartGroups>
+			<li>Neck</li>
+			<li>Torso</li>
+			<li>Shoulders</li>
+		  </bodyPartGroups>
+		  <wornGraphicPath>CGF1/Apparel/Runnin_Gunners/TacticalVest</wornGraphicPath>
+		  <layers>
+			<li>Middle</li>
+		  </layers>
+		  <tags>
+			<li>CGF1_MWP_RNG_Uniform_Vest</li>
+		  </tags>
+		  <defaultOutfitTags>
+			<li>Soldier</li>
+		  </defaultOutfitTags>
+		  <canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+          <canBeGeneratedToSatisfyWarmth>false</canBeGeneratedToSatisfyWarmth>
+          <canBeGeneratedToSatisfyToxicEnvironmentResistance>false</canBeGeneratedToSatisfyToxicEnvironmentResistance>
+		</apparel>
+		<tradeTags/>
+		<thingCategories>
+		  <li>Apparel</li>
+		</thingCategories>
+	</ThingDef>
+	
+	<ThingDef ParentName="CGF1_MWP_Apparel_UnmakeableBase">
+		<defName>CGF1_MWP_Apparel_RNG_Uniform_Black</defName>
+		<label>run'n'gunners uniform - black</label>
+		<description>A Run'N'Gunners combat uniform in black.</description>
+		<techLevel>Industrial</techLevel>
+		<graphicData>
+		  <texPath>CGF1/Apparel/Runnin_Gunners/BlackUniform</texPath>
+		  <graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<statBases>
+		  <MarketValue>255</MarketValue>
+		  <MaxHitPoints>150</MaxHitPoints>
+		  <Mass>0.3</Mass>
+		  <ArmorRating_Sharp>0.40</ArmorRating_Sharp>
+		  <ArmorRating_Blunt>0.08</ArmorRating_Blunt>
+		  <ArmorRating_Heat>0.10</ArmorRating_Heat>
+		  <Insulation_Cold>14.4</Insulation_Cold>
+	      <Insulation_Heat>3</Insulation_Heat>
+		  <EquipDelay>1.5</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<PainShockThreshold>0.10</PainShockThreshold>
+			<HuntingStealth>0.20</HuntingStealth>
+		</equippedStatOffsets>
+		<apparel>
+		  <countsAsClothingForNudity>true</countsAsClothingForNudity>
+		  <bodyPartGroups>
+			<li>Neck</li>
+			<li>Torso</li>
+			<li>Shoulders</li>
+			<li>Arms</li>
+			<li>Legs</li>
+		  </bodyPartGroups>
+		  <wornGraphicPath>CGF1/Apparel/Runnin_Gunners/BlackUniform</wornGraphicPath>
+		  <layers>
+			<li>OnSkin</li>
+		  </layers>
+		  <tags>
+			<li>CGF1_MWP_RNG_Uniform</li>
+		  </tags>
+		  <defaultOutfitTags>
+			<li>Soldier</li>
+		  </defaultOutfitTags>
+		  <canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+          <canBeGeneratedToSatisfyWarmth>false</canBeGeneratedToSatisfyWarmth>
+          <canBeGeneratedToSatisfyToxicEnvironmentResistance>false</canBeGeneratedToSatisfyToxicEnvironmentResistance>
+		</apparel>
+		<tradeTags/>
+		<thingCategories>
+		  <li>Apparel</li>
+		</thingCategories>
+	</ThingDef>
+	
+	<ThingDef ParentName="CGF1_MWP_Apparel_UnmakeableBase">
+		<defName>CGF1_MWP_Apparel_RNG_Uniform_Red</defName>
+		<label>run'n'gunners uniform - red</label>
+		<description>A Run'N'Gunners combat uniform in red.</description>
+		<techLevel>Industrial</techLevel>
+		<graphicData>
+		  <texPath>CGF1/Apparel/Runnin_Gunners/RedUniform</texPath>
+		  <graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<statBases>
+		  <MarketValue>255</MarketValue>
+		  <MaxHitPoints>150</MaxHitPoints>
+		  <Mass>0.3</Mass>
+		  <ArmorRating_Sharp>0.40</ArmorRating_Sharp>
+		  <ArmorRating_Blunt>0.08</ArmorRating_Blunt>
+		  <ArmorRating_Heat>0.10</ArmorRating_Heat>
+		  <Insulation_Cold>14.4</Insulation_Cold>
+	      <Insulation_Heat>3</Insulation_Heat>
+		  <EquipDelay>1.5</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<PainShockThreshold>0.10</PainShockThreshold>
+			<HuntingStealth>0.20</HuntingStealth>
+		</equippedStatOffsets>
+		<apparel>
+		  <countsAsClothingForNudity>true</countsAsClothingForNudity>
+		  <bodyPartGroups>
+			<li>Neck</li>
+			<li>Torso</li>
+			<li>Shoulders</li>
+			<li>Arms</li>
+			<li>Legs</li>
+		  </bodyPartGroups>
+		  <wornGraphicPath>CGF1/Apparel/Runnin_Gunners/RedUniform</wornGraphicPath>
+		  <layers>
+			<li>OnSkin</li>
+		  </layers>
+		  <tags>
+			<li>CGF1_MWP_RNG_Uniform</li>
+		  </tags>
+		  <defaultOutfitTags>
+			<li>Soldier</li>
+		  </defaultOutfitTags>
+		  <canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+          <canBeGeneratedToSatisfyWarmth>false</canBeGeneratedToSatisfyWarmth>
+          <canBeGeneratedToSatisfyToxicEnvironmentResistance>false</canBeGeneratedToSatisfyToxicEnvironmentResistance>
+		</apparel>
+		<tradeTags/>
+		<thingCategories>
+		  <li>Apparel</li>
+		</thingCategories>
+	</ThingDef>
+	
+	<ThingDef ParentName="CGF1_MWP_Apparel_UnmakeableBase">
+		<defName>CGF1_MWP_Apparel_RNG_Uniform_Blue</defName>
+		<label>run'n'gunners uniform - blue</label>
+		<description>A Run'N'Gunners combat uniform in blue.</description>
+		<techLevel>Industrial</techLevel>
+		<graphicData>
+		  <texPath>CGF1/Apparel/Runnin_Gunners/BlueUniform</texPath>
+		  <graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<statBases>
+		  <MarketValue>255</MarketValue>
+		  <MaxHitPoints>150</MaxHitPoints>
+		  <Mass>0.3</Mass>
+		  <ArmorRating_Sharp>0.40</ArmorRating_Sharp>
+		  <ArmorRating_Blunt>0.08</ArmorRating_Blunt>
+		  <ArmorRating_Heat>0.10</ArmorRating_Heat>
+		  <Insulation_Cold>14.4</Insulation_Cold>
+	      <Insulation_Heat>3</Insulation_Heat>
+		  <EquipDelay>1.5</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<PainShockThreshold>0.10</PainShockThreshold>
+			<HuntingStealth>0.20</HuntingStealth>
+		</equippedStatOffsets>
+		<apparel>
+		  <countsAsClothingForNudity>true</countsAsClothingForNudity>
+		  <bodyPartGroups>
+			<li>Neck</li>
+			<li>Torso</li>
+			<li>Shoulders</li>
+			<li>Arms</li>
+			<li>Legs</li>
+		  </bodyPartGroups>
+		  <wornGraphicPath>CGF1/Apparel/Runnin_Gunners/BlueUniform</wornGraphicPath>
+		  <layers>
+			<li>OnSkin</li>
+		  </layers>
+		  <tags>
+			<li>CGF1_MWP_RNG_Uniform_Trader</li>
+		  </tags>
+		  <defaultOutfitTags>
+			<li>Soldier</li>
+		  </defaultOutfitTags>
+		  <canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+          <canBeGeneratedToSatisfyWarmth>false</canBeGeneratedToSatisfyWarmth>
+          <canBeGeneratedToSatisfyToxicEnvironmentResistance>false</canBeGeneratedToSatisfyToxicEnvironmentResistance>
+		</apparel>
+		<tradeTags/>
+		<thingCategories>
+		  <li>Apparel</li>
+		</thingCategories>
+	</ThingDef>
+	
+</Defs>
